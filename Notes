@@ -1,0 +1,2 @@
+The below command is used to create aws instance using aws cli
+==> aws ec2 run-instances --region ap-south-1 --image-id ami-07f08c398f8a384e7 --instance-type t3.micro --count 1 --tag-specifications "ResourceType=instance,Tags=[{Key=Name,Value=hello},{Key=Application,Value=hello}]" --output json
